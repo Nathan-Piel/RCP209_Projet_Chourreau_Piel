@@ -1,0 +1,28 @@
+{
+  "N_EVENEMENTS": 30,
+  "PAS": 10,
+  "GARDER_OTHER": false,
+  "CLASSES_EXCLUES": [],
+  "PROPORTION_TEST": 0.2,
+  "DEBUT_TEST": "2011-04-26",
+  "N_PLIS_CV": 5,
+  "classes": [
+    "Bed_to_Toilet",
+    "Eating",
+    "Enter_Home",
+    "Housekeeping",
+    "Leave_Home",
+    "Meal_Preparation",
+    "Relax",
+    "Sleeping",
+    "Wash_Dishes",
+    "Work"
+  ],
+  "colonnes_heure": [
+    "heure_sin",
+    "heure_cos"
+  ],
+  "n_train": 58004,
+  "n_test": 14577,
+  "n_variables": 72
+}
